@@ -92,12 +92,10 @@ export default function MedischePage() {
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
               <ArrowLeft className="w-5 h-5 text-gray-600" />
-              <img
-                src="/vfig_logo.jpeg"
-                alt="VFIG logo"
-                style={{ height: '48px', width: 'auto', objectFit: 'contain' }}
-              />
-              <span className="text-lg font-semibold text-gray-900">Medische Sector</span>
+              <div className="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center">
+                <Heart className="w-5 h-5 text-red-600" />
+              </div>
+              <span className="text-lg font-semibold text-gray-900">VFIG - Medische Sector</span>
             </Link>
             <button 
               onClick={() => setIsContactOpen(true)}

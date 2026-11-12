@@ -2,8 +2,7 @@
 'use client';
 
 import { useState } from 'react';
-import { FileText, Shield, Phone, ArrowRight, ExternalLink, Calendar, Building2, Heart, Newspaper } from 'lucide-react';
-
+import { FileText, Shield, Phone, ArrowRight, ExternalLink, Calendar, Building2, Heart, Factory, Newspaper } from 'lucide-react';
 import ContactModal from './ContactModal';
 
 export default function VfigHomepage() {
@@ -45,7 +44,13 @@ export default function VfigHomepage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center space-x-3">
-              <img src="/vfig_logo.jpeg" alt="VFIG logo" className="h-10 w-auto object-contain" />
+              <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                <Factory className="w-6 h-6 text-white" />
+              </div>
+              <div>
+                <h1 className="text-xl font-bold text-gray-900">VFIG</h1>
+                <p className="text-xs text-gray-600">Vereniging van Fabrikanten van Industriële Gassen</p>
+              </div>
             </div>
             <nav className="hidden md:flex items-center space-x-8">
               <a href="/over" className="text-gray-700 hover:text-blue-600 transition-colors">Over</a>
@@ -68,7 +73,7 @@ export default function VfigHomepage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold text-gray-900 mb-6">
-              Nederlandse Branchevereniging voor Industriële Gassen
+              VFIG
             </h2>
             <p className="text-xl text-gray-600 mb-8">
               Wij vertegenwoordigen producenten van industriële gassen en zorgen voor veilige, gereguleerde toepassing 
@@ -112,7 +117,7 @@ export default function VfigHomepage() {
                 className="group bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-blue-300"
               >
                 <div className="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors">
-                  <Building2 className="w-8 h-8 text-green-600" />
+                  <Factory className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Industriële Sector</h3>
                 <p className="text-gray-600 mb-4">Procesgassen, lassen, voedselindustrie en energietoepassingen</p>
@@ -218,7 +223,7 @@ export default function VfigHomepage() {
           <div className="text-center">
             <div className="flex items-center justify-center space-x-3 mb-4">
               <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-                <Building2 className="w-5 h-5 text-white" />
+                <Factory className="w-5 h-5 text-white" />
               </div>
               <span className="text-lg font-bold">VFIG</span>
             </div>
